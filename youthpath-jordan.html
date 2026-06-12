@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="YouthPath Jordan case study by Joud Al-Faleh: Flask, machine learning, SQLite, and recommender system project." />
+  <title>YouthPath Jordan | Joud Al-Faleh Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html#top" aria-label="Joud Al-Faleh home">
+        <span class="brand-mark">JA</span>
+        <span>Joud Al-Faleh</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#intro">Intro</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#timeline">Education</a>
+        <a href="index.html#works">Works</a>
+        <a href="index.html#contact">Say Hello</a>
+      </div>
+      <div class="nav-socials" aria-label="Social links">
+        <a href="https://www.linkedin.com/in/joud-alfaleh-32b781245" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/joudzaid" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section case-hero">
+      <div class="container">
+        <div class="case-hero-card reveal">
+          <p class="case-kicker">Flask • Machine Learning • Recommender System • Social Impact AI</p>
+          <h1>YouthPath Jordan — AI Youth Opportunity Recommendation System</h1>
+          <p class="case-summary">
+            YouthPath Jordan is a full-stack AI prototype designed to help young people in Jordan discover suitable
+            opportunities in digital skills, leadership, volunteering, entrepreneurship, and community development.
+            The system predicts a broad development pathway, recommends relevant programs, stores results in SQLite,
+            and visualizes user activity through an impact dashboard.
+          </p>
+
+          <div class="case-actions">
+            <a class="btn primary" href="index.html#works">Back to Projects</a>
+            <a class="btn ghost" href="assets/Joud_AlFaleh_CV.pdf" download>Download CV</a>
+          </div>
+
+          <div class="case-meta">
+            <div><strong>Role</strong><span>Full-stack AI Developer</span></div>
+            <div><strong>Model</strong><span>Linear SVM classifier</span></div>
+            <div><strong>Recommender</strong><span>TF-IDF + cosine similarity</span></div>
+            <div><strong>Backend</strong><span>Flask + SQLite</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-section">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Project Overview</p>
+          <h2>Built to connect youth profiles with meaningful opportunities.</h2>
+          <p class="section-note">
+            The project was designed as a social-impact data science system that combines predictive modeling,
+            content-based recommendation, database storage, and a dashboard-style user interface.
+          </p>
+        </div>
+
+        <div class="case-grid">
+          <article class="case-card reveal">
+            <h3>Problem</h3>
+            <p>
+              Youth opportunities can be difficult to discover when users have different skills, interests, locations,
+              education levels, and career goals. A personalized system can make opportunity discovery easier and more targeted.
+            </p>
+          </article>
+
+          <article class="case-card reveal delay-1">
+            <h3>Solution</h3>
+            <p>
+              YouthPath Jordan collects a youth profile, predicts the user’s most suitable development pathway, then recommends
+              the most relevant programs using a content-based matching approach.
+            </p>
+          </article>
+
+          <article class="case-card reveal delay-1">
+            <h3>Impact</h3>
+            <p>
+              The prototype supports better program discovery, pathway awareness, and evidence-based dashboard insights for
+              youth-focused initiatives and social-impact planning.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-section">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">System Architecture</p>
+          <h2>End-to-end Flask AI workflow.</h2>
+        </div>
+
+        <div class="architecture-flow reveal">
+          <div class="flow-step">
+            <span>01</span>
+            <h4>User Form</h4>
+            <p>Collects age, governorate, education level, interests, skills, goals, and opportunity preferences.</p>
+          </div>
+          <div class="flow-step">
+            <span>02</span>
+            <h4>ML Model</h4>
+            <p>Predicts the broad pathway: Economic Participation, Leadership, or Sustainable Community Development.</p>
+          </div>
+          <div class="flow-step">
+            <span>03</span>
+            <h4>Recommender</h4>
+            <p>Uses TF-IDF and cosine similarity to rank the most relevant programs inside the predicted pathway.</p>
+          </div>
+          <div class="flow-step">
+            <span>04</span>
+            <h4>SQLite Storage</h4>
+            <p>Saves the user profile, predicted pathway, top program, match score, and recommendation timestamp.</p>
+          </div>
+          <div class="flow-step">
+            <span>05</span>
+            <h4>Dashboard</h4>
+            <p>Displays total recommendations, pathway distribution, governorate trends, and recent activity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-section">
+      <div class="container case-two-column">
+        <article class="case-panel reveal">
+          <h3>Machine Learning Model</h3>
+          <p>
+            The model predicts the broad youth development pathway from structured profile features such as age, governorate,
+            education level, availability, digital skills level, leadership interest, volunteering interest, and entrepreneurship interest.
+          </p>
+          <ul>
+            <li>Compared Logistic Regression, Linear SVM, Random Forest, and Extra Trees.</li>
+            <li>Removed text fields from the classifier to avoid overly perfect synthetic results.</li>
+            <li>Selected Linear SVM because it produced strong but realistic performance.</li>
+          </ul>
+
+          <div class="metrics-grid">
+            <div class="metric-card"><strong>0.90</strong><span>Test accuracy</span></div>
+            <div class="metric-card"><strong>0.8365</strong><span>Test macro F1</span></div>
+            <div class="metric-card"><strong>0.7810</strong><span>CV macro F1</span></div>
+            <div class="metric-card"><strong>3</strong><span>Predicted pathways</span></div>
+          </div>
+
+          <p class="case-note">
+            Tree-based models achieved very high scores on the synthetic dataset, so they were evaluated but not selected
+            as the final deployed model.
+          </p>
+        </article>
+
+        <article class="case-panel reveal delay-1">
+          <h3>Recommendation Logic</h3>
+          <p>
+            After predicting the pathway, the system recommends exact programs using the user’s skills, interests, career goal,
+            education level, and governorate. Program descriptions are converted into TF-IDF vectors and ranked using cosine similarity.
+          </p>
+          <ul>
+            <li>Filters programs by predicted pathway.</li>
+            <li>Combines program name, pathway, description, skills needed, and recommended-for fields.</li>
+            <li>Returns the top 3 recommended programs with similarity scores.</li>
+          </ul>
+
+          <div class="tech-stack">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>SQLite</span>
+            <span>Scikit-learn</span>
+            <span>Linear SVM</span>
+            <span>TF-IDF</span>
+            <span>Cosine Similarity</span>
+            <span>HTML/CSS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section case-section">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Features</p>
+          <h2>What the prototype includes.</h2>
+        </div>
+
+        <div class="case-grid">
+          <article class="case-card reveal">
+            <h3>Youth Profile Form</h3>
+            <p>Collects structured and text-based data from users in a simple web interface.</p>
+          </article>
+
+          <article class="case-card reveal">
+            <h3>AI Result Page</h3>
+            <p>Displays predicted pathway, top recommended programs, program type, required skills, and match scores.</p>
+          </article>
+
+          <article class="case-card reveal">
+            <h3>Impact Dashboard</h3>
+            <p>Summarizes recommendation activity using saved SQLite records for admin-style analysis.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <div class="container contact-card reveal">
+        <div>
+          <p class="eyebrow">Project Outcome</p>
+          <h2>A CV-ready full-stack AI prototype.</h2>
+          <p>
+            YouthPath Jordan demonstrates applied machine learning, recommender systems, Flask backend development,
+            database design, and dashboard thinking in one social-impact project.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn primary" href="index.html#contact">Contact Me</a>
+          <a class="btn ghost" href="index.html#works">More Projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Joud Al-Faleh. Built for GitHub Pages.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
